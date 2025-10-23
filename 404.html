@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>404 Pumpkin Not Found | University of Michigan</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Creepster&family=Roboto:wght@400;700&display=swap');
+    body {
+      margin: 0;
+      height: 100vh;
+      background: radial-gradient(circle at center, #0a0a0a, #000);
+      color: #ffcb05;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Creepster', cursive;
+      overflow: hidden;
+      position: relative;
+    }
+    header {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background: #00274c;
+      padding: 0.6em 1em;
+      display: flex;
+      align-items: center;
+      gap: 1em;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.6);
+    }
+    header img { height: 40px; }
+    header span {
+      font-family: 'Roboto', sans-serif;
+      color: #ffcb05;
+      font-size: 1.1rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+    }
+    h1 {
+      font-size: 6rem;
+      margin: 0;
+      text-shadow: 0 0 20px #ffcb05, 0 0 40px #ffcb05;
+      animation: flicker 2s infinite alternate;
+    }
+    p {
+      font-size: 2rem;
+      margin: 0.5em 0;
+      text-shadow: 0 0 10px #ffcb05;
+    }
+    .pumpkin {
+      font-size: 10rem;
+      text-shadow: 0 0 20px #ffcb05, 0 0 40px #ffcb05;
+      animation: pulse 2s infinite ease-in-out;
+    }
+    .fog {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 200%;
+      height: 200%;
+      background: url('https://www.transparenttextures.com/patterns/fog.png');
+      opacity: 0.15;
+      animation: drift 60s linear infinite;
+    }
+    @keyframes flicker {
+      0% { opacity: 1; text-shadow: 0 0 20px #ffcb05, 0 0 40px #ffcb05; }
+      50% { opacity: 0.9; text-shadow: 0 0 10px #ffcb05; }
+      100% { opacity: 1; text-shadow: 0 0 30px #ffcb05, 0 0 60px #ffcb05; }
+    }
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.1); opacity: 0.9; }
+    }
+    @keyframes drift {
+      from { transform: translateX(0); }
+      to { transform: translateX(-50%); }
+    }
+    .btn {
+      margin-top: 2em;
+      padding: 0.6em 1.4em;
+      background: transparent;
+      border: 2px solid #ffcb05;
+      color: #ffcb05;
+      font-family: 'Roboto', sans-serif;
+      font-weight: bold;
+      font-size: 1.1rem;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: all 0.3s;
+    }
+    .btn:hover {
+      background: #ffcb05;
+      color: #00274c;
+      box-shadow: 0 0 20px #ffcb05;
+    }
+    footer {
+      position: absolute;
+      bottom: 1em;
+      font-family: 'Roboto', sans-serif;
+      color: #aaa;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="fog"></div>
+  <header>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6e/Michigan_Wolverines_logo.svg" alt="U-M Logo">
+    <span>University of Michigan · College of Engineering</span>
+  </header>
+  <div class="pumpkin">🎃</div>
+  <h1>404</h1>
+  <p>Pumpkin Not Found</p>
+  <a href="/" class="btn">Return to U-M Home</a>
+  <footer>© University of Michigan, Ann Arbor</footer>
+</body>
+</html>

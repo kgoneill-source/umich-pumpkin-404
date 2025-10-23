@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>U-M Halloween Test Site</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #00274c 20%, #000 80%);
+      color: #ffcb05;
+      font-family: 'Roboto', sans-serif;
+      text-align: center;
+    }
+    h1 { font-size: 3rem; }
+    a {
+      color: #ffcb05;
+      border: 2px solid #ffcb05;
+      padding: 0.5em 1em;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: all 0.3s;
+      margin-top: 1em;
+      display: inline-block;
+    }
+    a:hover {
+      background: #ffcb05;
+      color: #00274c;
+      box-shadow: 0 0 15px #ffcb05;
+    }
+    footer {
+      position: absolute;
+      bottom: 1em;
+      font-size: 0.9rem;
+      color: #bbb;
+    }
+  </style>
+</head>
+<body>
+  <h1>Welcome to the University of Michigan Halloween Page</h1>
+  <p>Click below to see what happens when you can’t find your pumpkin...</p>
+  <a href="/thispagedoesnotexist">Lose the pumpkin 🎃</a>
+  <footer>© University of Michigan, College of Engineering</footer>
+</body>
+</html>
